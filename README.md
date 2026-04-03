@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hello, I'm Cory Soto
+This is where I am working on my data projects!
 <!--
 **corysoto/corysoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
